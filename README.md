@@ -46,7 +46,7 @@ The splitter features a 4 wire pluggable screw terminal on each side in which th
 The associated firmware that you need to run on this device was not yet implemented. I will be a combination of:
 * [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) compiled with `env:M5STACK_COREINK`
 * [twomes-opentherm-monitor-firmware](https://github.com/energiegedrag-nl/twomes-opentherm-monitor-firmware) 
-* [twomes-boiler-base-firmware](https://github.com/energiegedrag-nl/needforheat-boiler-monitor-firmware).
+* [needforheat-boiler-monitor-firmware](https://github.com/energiegedrag-nl/needforheat-boiler-monitor-firmware).
 
 ## Producing
 
